@@ -20,4 +20,5 @@ read -p "Enter file name: " filename
     fi
 }
 
+#call function
 file_checker
